@@ -2,7 +2,7 @@
   "platform": "ios",
   "minVersion": "13.0",
   "packages": [
-    {"url": "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", "version": "13.6.0", "products": ["GoogleMobileAds"]}
+    {"url": "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", "version": "13.13.0", "products": ["GoogleMobileAds"]}
 {{#admob.applovin_ios}}
     ,{"url": "https://github.com/googleads/googleads-mobile-ios-mediation-applovin.git", "from": "13.6.400", "products": ["AppLovinAdapterTarget"]}
 {{/admob.applovin_ios}}

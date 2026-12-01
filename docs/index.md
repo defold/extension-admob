@@ -22,7 +22,9 @@ Before you begin you need to either [sign in](https://admob.google.com/home/) to
 
 ### Android requirements
 
-Android builds use the [GMA Next-Gen SDK](https://developers.google.com/admob/android/next-gen/quick-start), which requires Android minimum SDK version 24 and compile SDK version 34 or later. [The GMA Next-Gen SDK does not support Android TV](https://developers.google.com/admob/android/next-gen/sdk).
+Android builds use the GMA Next-Gen SDK. Set **Android → Minimum SDK Version** to **26** (Android 8.0) or higher to satisfy the SDK's JavaScriptEngine dependency. The SDK requires compile SDK version 35 or later. [GMA Next-Gen SDK setup](https://developers.google.com/admob/android/next-gen/quick-start)
+
+[The GMA Next-Gen SDK does not support Android TV](https://developers.google.com/admob/android/next-gen/sdk).
 
 The removed Android `SMART_BANNER` format is no longer exposed by the extension. Use `admob.SIZE_ADAPTIVE_BANNER` instead.
 
